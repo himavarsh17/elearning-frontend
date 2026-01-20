@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth dark mode */
+html {
+  transition: background-color 0.3s, color 0.3s;
+}
+/* ===== Smooth UI ===== */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+/* ===== Page Container ===== */
+.page-center {
+  min-height: calc(100vh - 160px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Auth Card ===== */
+.auth-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.dark .auth-card {
+  background: #1f2937;
+}
+
+/* ===== Inputs ===== */
+.input {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #2563eb;
+}
+
+.dark .input {
+  background: #111827;
+  border-color: #374151;
+  color: white;
+}
+
+/* ===== Primary Button ===== */
+.btn-primary {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+
+/* ===== Link ===== */
+.link {
+  color: #2563eb;
+  font-weight: 500;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* ===== Course Card Hover ===== */
+.course-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
